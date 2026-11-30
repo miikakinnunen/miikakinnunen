@@ -40,6 +40,8 @@ Below is a brief overview of selected projects that have already been migrated. 
 
 A full-stack e-commerce platform designed and implemented from the ground up, modeling a production-oriented commerce system with secure authentication, transactional checkout, asynchronous payment processing, and administrative tooling.
 
+**[↗ View the E-commerce Platform repository on GitHub](https://github.com/miikakinnunen/e-commerce)**
+
 ### Preview Images
 
 <details>
