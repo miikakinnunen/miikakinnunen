@@ -119,6 +119,8 @@ A full-stack e-commerce platform designed and implemented from the ground up, mo
 
 A full-stack social matching platform built with Go and React, connecting gamers through both a custom weighted recommendation algorithm and AI-powered semantic profile matching. The platform combines geospatial proximity filtering, strict access control, prioritized recommendations, and real-time communication.
 
+**[↗ View the Interest-Based Geospatial Matching Platform repository on GitHub](https://github.com/miikakinnunen/gamers-match)**
+
 ### Preview Images
 
 <details>
