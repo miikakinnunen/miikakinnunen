@@ -562,26 +562,38 @@ The practical effect is that the research report is no longer dependent on which
 
 ---
 
-## 🎬 Video Creator 
+## 🎬 Video Creator — Alternative
 
-A local-first video production application that turns a topic and captured sources into a narrated, captioned explainer video. A browser-based workspace guides the process from source research and AI-assisted scripting to storyboard review, scene images, local rendering, and downloading the finished video and subtitles.
+Video Creator is a local-first browser app for turning a topic and captured sources into a narrated, captioned explainer. An external AI agent drafts the research brief, script, storyboard, and render composition. The app brings those drafts into a reviewable workflow, from checking where each script claim came from to rendering the approved video locally.
 
-**Tech Stack**
+[**Sample video · History of String Theory**](./media/video_creator/history-of-string-theory.mp4) · 4 min 45 sec · 1080p MP4
 
-* Backend: Node.js, TypeScript, Fastify
-* Frontend: React, Vite, TypeScript, CSS
-* Video Rendering: HyperFrames, FFmpeg, FFprobe
-* Narration & Captions: Kokoro local TTS, speech alignment, SRT/VTT exports
-* Testing: Vitest, Playwright
-<p>
+### Workflow highlights
 
-**Highlights**
+- **Research you can trace.** Discover sources or add URLs, review captured evidence, and follow script claims back to their sources.
+- **Editorial and visual review.** Review the AI-assisted research brief, script, and storyboard. Import and select generated scene illustrations, or upload your own images with framing previews and attribution details.
+- **Local narration and rendering.** Generate speech with Kokoro, synchronize captions and scene transitions to narration, and preview the HyperFrames composition before rendering. Export the MP4 and SRT/VTT subtitles.
+- **Quality review before publishing.** Run automated technical checks, inspect representative frames, and review warnings before accepting the render as ready to publish.
+- **Resumable projects.** Local project folders retain source material, assets, revisions, and outputs. When approved inputs change, the app flags the affected steps so you know what needs to be regenerated.
 
-- Source discovery and capture with reviewable evidence linking script claims back to their sources
-- AI-assisted research, scripts, storyboards, and visual compositions through external agent workflows
-- Human review and approval at each production stage, with affected steps marked for regeneration when inputs change
-- Scene image uploads with framing previews and attribution details
-- Local speech generation with synchronized captions and scene transitions aligned to narration
-- Preview and approval of visual compositions before local video rendering
-- Automated quality checks and human review before accepting the finished video for download
-- Resumable projects stored in local folders, preserving source material, assets, revisions, and outputs
+### Preview images
+
+<details>
+    <summary><strong>🟦 View project screenshots — click to expand</strong></summary>
+    <img src="./media/video_creator/01-sources.png" width="300" alt="Sources tab with discovery, capture, and source readiness" />
+    <img src="./media/video_creator/02-research-brief.png" width="300" alt="Research Brief tab with editable evidence summaries" />
+    <img src="./media/video_creator/03-script.png" width="300" alt="Script tab with a resolved claim review flag" />
+    <img src="./media/video_creator/03b-script-editor.png" width="300" alt="Close-up of the script hook editor" />
+    <img src="./media/video_creator/04-storyboard.png" width="300" alt="Storyboard tab with scene image controls" />
+    <img src="./media/video_creator/04b-storyboard-scene.png" width="300" alt="Close-up of a scene with visual description, narration, and on-screen text" />
+    <img src="./media/video_creator/05-narration-subtitles.png" width="300" alt="Narration and Subtitles tab with timing controls and caption warnings" />
+    <img src="./media/video_creator/06-render.png" width="300" alt="Render tab with a package handoff and readiness controls" />
+    <img src="./media/video_creator/07-review-and-publish.png" width="300" alt="Review and Publish tab with a rendered video and download controls" />
+</details>
+
+### Tech stack
+
+- **Frontend:** React, Vite, TypeScript, CSS
+- **Backend:** Node.js, TypeScript, Fastify
+- **Media:** HyperFrames, FFmpeg, FFprobe, Kokoro local TTS, speech alignment
+- **Testing:** Vitest, Playwright
