@@ -562,7 +562,7 @@ The practical effect is that the research report is no longer dependent on which
 
 ---
 
-## 🎬 Video Creator — Alternative
+## 🎬 Video Creator
 
 Video Creator is a local-first browser app for turning a topic and captured sources into a narrated, captioned explainer. An external AI agent drafts the research brief, script, storyboard, and render composition. The app brings those drafts into a reviewable workflow, from checking where each script claim came from to rendering the approved video locally.
 
